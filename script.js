@@ -59,3 +59,31 @@ if (contactForm) {
     contactForm.reset();
   });
 }
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const techCards = document.querySelectorAll(".tech-card");
+
+filterButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    // Remove active class
+    filterButtons.forEach((btn) => {
+      btn.classList.remove("active");
+    });
+
+    // Activate selected button
+    button.classList.add("active");
+
+    const selectedCategory = button.dataset.filter;
+
+    // Filter technology cards
+    techCards.forEach((card) => {
+      const category = card.dataset.category;
+
+      if (selectedCategory === "all" || category === selectedCategory) {
+        card.classList.remove("hidden");
+      } else {
+        card.classList.add("hidden");
+      }
+    });
+  });
+});

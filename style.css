@@ -55,3 +55,187 @@ html {
   transform: translateY(-8px);
   transition: 0.3s;
 }
+
+/* CORE TECHNOLOGIES */
+
+.technologies-section {
+  padding: 80px 20px;
+  background: #101422;
+  color: #fff;
+}
+
+.section-container {
+  max-width: 1170px;
+  margin: auto;
+}
+
+.technologies-section h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 28px;
+}
+
+.tech-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 30px;
+  padding: 6px;
+  border: 1px solid #2b3040;
+  border-radius: 16px;
+  background: #171c2b;
+}
+
+.filter-btn {
+  background: transparent;
+  color: #a5b4cc;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #1647f5;
+  color: white;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.tech-card {
+  min-height: 185px;
+  border: 1px solid #293143;
+  border-radius: 19px;
+  padding: 18px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  border-color: #1647f5;
+  box-shadow: 0 8px 25px rgba(22, 71, 245, 0.12);
+}
+
+.tech-card h3 {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.tech-icon {
+  width: 58px;
+  height: 58px;
+  border: 1px solid #293143;
+  border-radius: 15px;
+  background: #0d1220;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 27px;
+  font-weight: 800;
+  color: #38bdf8;
+}
+
+.js-icon {
+  background: #f7df1e;
+  color: #000;
+}
+.odoo-icon {
+  color: #b46c9b;
+  border: none;
+  background: none;
+}
+.python-icon {
+  color: #ffca28;
+}
+.figma-icon {
+  color: #a855f7;
+}
+.html-icon {
+  background: #e44d26;
+  color: white;
+}
+.bootstrap-icon {
+  background: #7952b3;
+  color: white;
+}
+.node-icon {
+  color: #65b84b;
+}
+.docker-icon {
+  color: #2496ed;
+}
+.jenkins-icon {
+  background: #d33833;
+  color: white;
+}
+.dotnet-icon {
+  color: #a855f7;
+}
+.ai-icon {
+  color: #10b981;
+}
+
+.tech-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.tech-tags span {
+  font-size: 10px;
+  padding: 5px 8px;
+  border: 1px solid #293143;
+  border-radius: 5px;
+  background: #1a2030;
+  color: #91b9ed;
+}
+
+.tech-card.hidden {
+  display: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .tech-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .tech-card {
+    min-height: 175px;
+  }
+
+  .filter-btn {
+    padding: 9px 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 360px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}
