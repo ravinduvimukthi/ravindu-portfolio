@@ -239,3 +239,8 @@ html {
     grid-template-columns: 1fr;
   }
 }
+
+.fa-brands {
+  font-size: 24px;
+  line-height: 1;
+}
